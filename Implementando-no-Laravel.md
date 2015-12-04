@@ -16,7 +16,7 @@ use PHPSC\PagSeguro\Items\Item;
 use PHPSC\PagSeguro\Requests\Checkout\CheckoutService;`
 
 4 - Crie suas credenciais:
-`/* Ambiente de testes: */
+`
 $credentials = new Credentials(
     'email',
     'token',
