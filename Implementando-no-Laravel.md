@@ -24,15 +24,15 @@ $credentials = new Credentials(
 );`
 
 5 - Faça a requisição:
-`try{
-	$service = new CheckoutService($credentials); // cria instância do serviço de pagamentos
-	$checkout = $service->createCheckoutBuilder()
-	                    ->addItem(new Item(id_item, "titulo_produto", preco_produto))
-			    ->getCheckout();
+`try{`
+	`$service = new CheckoutService($credentials); // cria instância do serviço de pagamentos`
+	`$checkout = $service->createCheckoutBuilder()`
+	                    `->addItem(new Item(id_item, "titulo_produto", preco_produto))`
+			    `->getCheckout();`
 
-	$response = $service->checkout($checkout);
+	`$response = $service->checkout($checkout);`
 
-	return $response->getRedirectionUrl(); //URL do pagseguro
-}catch (Exception $error){
-	return $error->getMessage(); // mensagem de erro
-}`
+	`return $response->getRedirectionUrl(); //URL do pagseguro`
+`}catch (Exception $error){`
+	`return $error->getMessage(); // mensagem de erro`
+`}`
